@@ -1,14 +1,28 @@
 {
   "name": "kshot",
   "author": "kriaiss",
-  "version": "1.0.1",
-  "description": "minimalistic screenshot utility",
-  "dependencies": [
-    "pyobjc-framework-cocoa",
-    "pyqt6"
+  "version": "1.0.2",
+  "ktools_version": "2.0.0",
+  "description": "region screenshot tool saving captures to clipboard and folder",
+  "readme": "region screenshot utility that captures any selected screen area to clipboard and optionally to disk.\n\n**highlights:**\n- **clipboard & folder saving**: copies captured regions straight to the clipboard and optionally saves timestamped png files (`~/pictures/kshots` by default)\n- **controls & hotkey**: trigger with `opt+cmd+backtick` / ⌥⌘+grave (customizable), toggle saving, or pick a target folder in plugin settings\n\n**requires:** macos screen recording permission · **dependencies:** none",
+  "preview": "kshot_dark.png",
+  "screenshots": [
+    "kshot_dark.png",
+    "kshot_light.png"
   ],
+  "dependencies": [],
   "settings": [
     "toggle saving",
     "select screenshots folder"
+  ],
+  "hotkeys": {
+    "take_screenshot": {
+      "label": "take screenshot",
+      "hotkey": "opt+cmd+`",
+      "callback": "take_screenshot"
+    }
+  },
+  "preserve": [
+    "kshot.json"
   ]
 }
